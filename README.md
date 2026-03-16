@@ -1,3 +1,13 @@
+## Installation Guide
+
+Follow these steps to run the project:
+
+1. Clone the repository
+2. Install required dependencies
+3. Run the application
+
+This guide helps contributors quickly set up the project.
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
